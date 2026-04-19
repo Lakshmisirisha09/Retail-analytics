@@ -356,13 +356,3 @@ Most important predictors (from feature importance):
 
 ---
 
-## 👨‍💻 Author
-
-Built as a portfolio project demonstrating:
-- End-to-end ML pipeline design
-- Supply chain domain knowledge
-- Clean, modular Python code
-- Professional data visualisation
-- Interactive dashboard development
-
----
